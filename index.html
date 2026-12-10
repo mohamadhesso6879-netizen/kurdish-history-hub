@@ -411,7 +411,7 @@ footer p{margin:0 0 8px;max-width:80ch}
 </section>
 </div>
 
-<footer class="band"><div class="wrap"><p id="f1"></p><p id="f2"></p></div></footer>
+<footer class="band"><div class="wrap"><p id="f1"></p></div></footer>
 
 <script>
 {
@@ -428,7 +428,6 @@ all:['All','Hemû','هەموو','الكل'],
 none:['No matches. Try another word or era.','Tiştek nehat dîtin. Peyveke an serdemeke din biceribîne.','هیچ ئەنجامێک نییە. وشە یان سەردەمێکی تر تاقی بکەرەوە.','لا نتائج. جرّب كلمة أو حقبة أخرى.'],
 note:['Entries before about 2000 BCE describe the land where Kurds live today, not Kurds as a named people. Links between ancient peoples and modern Kurds are noted where historians debate them.','Tomarên berî nêzî 2000 B.Z. behsa axa ku Kurd îro lê dijîn dikin, ne Kurdan wek gelekî navdar. Girêdanên di navbera gelên kevnar û Kurdên îro de li cihê ku dîroknas li ser nîqaş dikin têne destnîşankirin.','تۆمارەکانی پێش نزیکەی 2000 پ.ز باسی ئەو خاکە دەکەن کە کورد ئەمڕۆ تێیدا دەژین، نەک کورد وەک گەلێکی ناودار. پەیوەندیی نێوان گەلانی کۆن و کوردی ئەمڕۆ لەو شوێنانەی مێژوونووسان مشتومڕی لەسەر دەکەن ئاماژەی پێکراوە.','تصف المدخلات السابقة لنحو 2000 ق.م الأرض التي يعيش عليها الكرد اليوم، لا الكرد كشعب مسمّى. ويُشار إلى الصلات بين الشعوب القديمة والكرد المعاصرين حيث يختلف المؤرخون فيها.'],
 f1:['Still growing: more athletes sport by sport, more songs and poets, and stronger primary sources to replace the Wikipedia overviews. Use Suggest to send what is missing.','Hîn mezin dibe: bêtir werzişvan, stran û helbestvan, û çavkaniyên resen ên xurttir li şûna kurteyên Wîkîpediyayê. Bi Pêşniyar bike tiştên kêm bişîne.','هێشتا گەشە دەکات: وەرزشوان، گۆرانی و شاعیری زیاتر، و سەرچاوەی ڕەسەنی بەهێزتر لە جیاتی کورتەکانی ویکیپیدیا. بە «پێشنیار بکە» ئەوەی کەمە بنێرە.','لا يزال ينمو: مزيد من الرياضيين والأغاني والشعراء، ومصادر أصلية أقوى بدل لمحات ويكيبيديا. أرسل ما ينقص عبر «اقترح».'],
-f2:['Kurmanji, Sorani and Arabic text was drafted by Claude and should be checked by native speakers. Recent events reflect reporting up to December 2026.','Nivîsa Kurmancî, Soranî û Erebî ji aliyê Claude ve hatiye amadekirin û divê axêverên zikmakî kontrol bikin. Bûyerên dawî heta Kanûna 2026an in.','دەقی کورمانجی، سۆرانی و عەرەبی لەلایەن Claude ەوە ئامادە کراوە و پێویستە قسەکەرانی زگماک پێیدا بچنەوە. ڕووداوە نوێیەکان تا کانوونی یەکەمی 2026ن.','صاغ Claude النصوص الكرمانجية والسورانية والعربية، وينبغي أن يراجعها متحدثون أصليون. تعكس الأحداث الأخيرة التقارير حتى كانون الأول/ديسمبر 2026.']
 };
 const ERAS=[
 {id:'pre',from:-1e9,c:'#e3a72f',n:['Prehistory','Pêşdîrok','پێش مێژوو','ما قبل التاريخ']},
@@ -1271,7 +1270,7 @@ function setLang(l){
   const st=[['60,000+',UI.s1],[String(E.length),UI.s2],['4',UI.s3]];
   $('stats').innerHTML=st.map(([b,s])=>`<div><b>${b}</b><span>${esc(s[li()])}</span></div>`).join('');
   $('cap').textContent=UI.cap[li()];$('q').placeholder=UI.q[li()];$('note').textContent=UI.note[li()];
-  $('f1').textContent=UI.f1[li()];$('f2').textContent=UI.f2[li()];
+  $('f1').textContent=UI.f1[li()];
   chips();list();draw();sources();menu();mapUI();libUI();phUI();peUI();toUI();cuUI();calUI();muUI();leUI();meUI();suUI();
   $('abH').textContent=VIEWS.find(v=>v[0]==='about')[1][li()];
   $('ab').innerHTML=ABOUT.map(c=>`<section class="cbox" style="border-top-color:${c.col}"><h3>${esc(c.h[li()])}</h3><p>${esc(c.p[li()])}</p></section>`).join('');
