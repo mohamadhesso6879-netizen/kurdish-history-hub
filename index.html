@@ -1397,7 +1397,7 @@ function setLang(l){
   document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
   $('title').textContent=UI.title[li()];document.title=UI.title[li()];
   $('lede').textContent=UI.lede[li()].replace('{n}',E.length);
-  const st=[['60,000+',UI.s1],[String(E.length),UI.s2],['4',UI.s3]];
+  const st=[['60,000+',UI.s1]];
   $('stats').innerHTML=st.map(([b,s])=>`<div><b>${b}</b><span>${esc(s[li()])}</span></div>`).join('');
   $('cap').textContent=UI.cap[li()];$('q').placeholder=UI.q[li()];$('note').textContent=UI.note[li()];
   $('f1').textContent=UI.f1[li()];
